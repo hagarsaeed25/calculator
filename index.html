@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculator</title>
+    <link rel="stylesheet" href="assets/main.css" />
+  </head>
+  <body>
+    <main class="calculator" role="application" aria-label="آلة حاسبة">
+      <div class="top-row">
+        <div class="brand">
+          <div class="logo">AC</div>
+          <div>
+            <h1>آلة حاسبة</h1>
+          </div>
+        </div>
+        <div>
+          <button id="historyToggle" class="history-toggle" aria-expanded="false">سجل الحسابات</button>
+        </div>
+      </div>
+
+      <section class="screen" id="screen">
+        <div class="expression" id="expression">0</div>
+        <div class="result" id="result">0</div>
+      </section>
+
+      <section class="buttons" role="grid">
+        <button class="calc-btn clear small" data-action="clear">C</button>
+        <button class="calc-btn small" data-action="back">⌫</button>
+        <button class="calc-btn small" data-value="%">%</button>
+        <button class="calc-btn op" data-value="/">÷</button>
+
+        <button class="calc-btn" data-value="7">7</button>
+        <button class="calc-btn" data-value="8">8</button>
+        <button class="calc-btn" data-value="9">9</button>
+        <button class="calc-btn op" data-value="*">×</button>
+
+        <button class="calc-btn" data-value="4">4</button>
+        <button class="calc-btn" data-value="5">5</button>
+        <button class="calc-btn" data-value="6">6</button>
+        <button class="calc-btn op" data-value="-">−</button>
+
+        <button class="calc-btn" data-value="1">1</button>
+        <button class="calc-btn" data-value="2">2</button>
+        <button class="calc-btn" data-value="3">3</button>
+        <button class="calc-btn op" data-value="+">+</button>
+
+        <button class="calc-btn" data-value="0">0</button>
+        <button class="calc-btn" data-value=",">.</button>
+        <button class="calc-btn" data-action="paren">( )</button>
+        <button class="calc-btn equal" data-action="equals">=</button>
+      </section>
+
+      <div class="history" id="history" hidden aria-live="polite"></div>
+    </main>
+    <script src="assets/main.js"></script>
+  </body>
+</html>
